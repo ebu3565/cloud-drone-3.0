@@ -1,0 +1,10 @@
+[15-Jul-2025 16:30:01 UTC] PHP Warning:  require_once(includes/login.inc.php): Failed to open stream: No such file or directory in /home/clouddr1/public_html/update - Copy/admin/dashboard.php on line 2
+[15-Jul-2025 16:30:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/login.inc.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/clouddr1/public_html/update - Copy/admin/dashboard.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/clouddr1/public_html/update - Copy/admin/dashboard.php on line 2
+[15-Jul-2025 16:35:33 UTC] PHP Warning:  require_once(includes/login.inc.php): Failed to open stream: No such file or directory in /home/clouddr1/public_html/update - Copy/admin/dashboard.php on line 2
+[15-Jul-2025 16:35:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'includes/login.inc.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/clouddr1/public_html/update - Copy/admin/dashboard.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/clouddr1/public_html/update - Copy/admin/dashboard.php on line 2
