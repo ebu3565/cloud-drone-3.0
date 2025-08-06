@@ -8,7 +8,7 @@ if (!isset($_SESSION['admin_id'])) {
     exit();
 }
 
-// Then your existing includes
+// Then your existing includes yes
 require_once __DIR__ . '/includes/login.inc.php';
 require_once __DIR__ . '/includes/admin_db.inc.php'; 
 require_once __DIR__ . '/includes/admin_model.inc.php';
